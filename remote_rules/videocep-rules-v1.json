@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "refreshHours": 24,
+  "rejectUrlPatterns": [
+    "https://\\w{2,3}.pornhub.(com|org)/_xa/ads\\?.+",
+    "https://\\w{2,3}.pornhub.(com|org)/interstitial\\?.+",
+    "https://missav.*/pop\\?url=.+"
+  ],
+  "forceProbeRules": [
+    {
+      "id": "reference-adapters-01",
+      "pageHostSuffixes": [],
+      "pageUrlPatterns": [
+        "https://\\w{0,5}.?(xvideos|xvv1deos|xv-videos|xvideos-ar)\\d{0,3}.?\\w{0,5}/video.*",
+        "https://\\w{0,5}.?(xnxx|txnhh|xnxx-arabic)\\d{0,3}.?\\w{0,5}/video.*",
+        "https://\\w{2,3}.pornhub(|premium).(com|org)/view_video.php.+",
+        "https://www.redtube.com.?\\w{0,2}/\\d{6,12}.*",
+        "https://\\w{0,5}.?(xhamster|xhadult|xhtotal|xhfull|xhofficial|xhaccess|xhcontent|megaxh|localxh|xhopen|fullxh|xhspot|xhunlim|xhplanet)\\d{0,3}.?\\w{0,5}/videos.*",
+        "https://www.youjizz.com/videos/.+",
+        "https://www.tube8.+/porn-video/.+",
+        "https://\\w{0,3}.?spankbang.(com|party)/.*/video/.+",
+        "https://www.dailymotion.com/video/.*",
+        "https://vimeo.com/\\d{6,12}.*",
+        "https://x.com.*",
+        "https://www.instagram.com.*",
+        "https://\\w{1,3}.facebook.com/.*",
+        "https://www.facebook.com/watch/?v=.*",
+        "https://\\w{2,3}.pinterest.+/pin/.+"
+      ],
+      "urlPatterns": [".*"]
+    },
+    {
+      "id": "reference-adapters-02",
+      "pageHostSuffixes": [],
+      "pageUrlPatterns": [
+        "https://www.thumbzilla.com/watch/.+",
+        "https://video.fc2.com.*/content/.+",
+        "https://anyporn.com/\\d{3,8}/?.*",
+        "(https://xcafe.com/\\d{3,8}/.*)|(https://www.thepornbang.com/video/.+)|(https://\\w{1,2}.alooytv10.com/watch/.+)",
+        "(https://(pornone.com|freeindianporn.info)/.+)|(https://(collectionofbestporn|anysex|xgroovy|beta.xfreehd|www.(pornhat|superporn|arbada|porn300|porngo|xxxfiles)).com/video.+)|(https://www.arabxn.com/watch.+)|(http://xxx18hot.com.*content=.+)|(https://www.tnaflix.com/.*/video.+)|(https://(ok|www.wow).xxx/video.+)",
+        "https://www.tiktok.com/.*",
+        "https://(idaprikol.ru|ifunny.co|www.(erome|tumblr).com|9gag.com/).*",
+        "https://www.boyfriendtv.com/.*video.+",
+        "https://(xhamster.com/xembed.php|xh.video).+",
+        "https://www.reddit.com.*",
+        "(https?://\\w{0,12}.?xvideos.*)|(https?://\\w{0,5}.?xnxx.*)",
+        "https://www.bhaskar.com/.*/video/.*",
+        "https://\\w{2,5}.eporner.com/(video|hd-porn).+",
+        "https://(tv|m.sports).naver.com/(v|video)/.+",
+        "https://www.tokyomotion.net/video/.+"
+      ],
+      "urlPatterns": [".*"]
+    },
+    {
+      "id": "reference-adapters-03",
+      "pageHostSuffixes": [],
+      "pageUrlPatterns": [
+        "https://(m.|)(vk|vkvideo).(com|ru)/.*video.+",
+        "https://(m.|)(vk|vkvideo).(com|ru)/clip.+",
+        "https://www.(youporn|you-porn).com/watch.+",
+        "(https://(www.|)(cnnamador|sexalarab|sexvid|indianbfvideos|hindibfvideo|tktube).(com|xxx|pro)/.+)|(https://(www.|)(desitales2|fpo|porntrex|kissjav|rule34video|thisvid|xozilla|love4porn|hdtube|analdin|porngem|3movs|pimpbunny|rat|youx).(com|xxx|porn)/video.+)",
+        "https://(veopornogratis|pornoamateurvip).xxx/.+",
+        "https://www.namasha.com/v/.+",
+        "https://m.hqporner.com/.+",
+        "https://(xxxdan|jizzbunker).com/.+",
+        "https://blumpkintube.com/video/.+",
+        "https://faphouse.com.*/videos/.+",
+        "https://onlyfans.com/.*",
+        "https://tubesafari.com/video.+",
+        "https://www.mrvideospornogratis.xxx/.+",
+        "https://txxx.com/videos/.+",
+        "https://91porny.com/video/.+"
+      ],
+      "urlPatterns": [".*"]
+    },
+    {
+      "id": "reference-adapters-04",
+      "pageHostSuffixes": [],
+      "pageUrlPatterns": [
+        "https://xxxbp.tv/video.+",
+        "https://www.pornlulu.com/v/.+",
+        "https://coub.com/view/.+",
+        "https://m.bilibili.com/video/.+",
+        "https://www.bilibili.tv.*/(video|play)/.+",
+        "https://(noodlemagazine|mat6tube).com/watch/.+",
+        "https://m.naver.com/shorts/?mediaId=.*",
+        "https://\\w{2,3}.pornhub.com/shorties/.+"
+      ],
+      "urlPatterns": [".*"]
+    },
+    {
+      "id": "reference-request-endpoints",
+      "pageHostSuffixes": [],
+      "pageUrlPatterns": [],
+      "urlPatterns": [
+        "https://apis.naver.com/rmcnmv/rmcnmv/vod/play/v2.0/.*",
+        "https://tn.txxx.tube/contents/videos_sources.*",
+        "https://www.instagram.com/api/v1/feed/reels_media/.*",
+        "(?i)/(?:master|playlist|manifest|chunklist|sublist)(?:[._/?-]|$)",
+        "(?i)(?:fbcdn\\.net|vimeocdn\\.com|akamaized\\.net).*(?:\\.mp4(?:[?#]|$)|\\.m3u8(?:[?#]|$)|\\.mpd(?:[?#]|$)|master|playlist)"
+      ]
+    }
+  ]
+}

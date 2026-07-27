@@ -1,0 +1,13 @@
+FULL_AUDIT_SOURCE_GATES_PASS count=12
+no_manage_external_storage
+no_ssl_proceed_literal
+no_trust_all_tls
+no_forced_webview_debug
+canonical_webview_factory
+webview_file_access_disabled
+webview_content_access_disabled
+no_startup_sticky_fgs
+no_global_meta_video_context
+full_audit_contract_present
+intent_regression_test_present
+cookie_regression_test_present
